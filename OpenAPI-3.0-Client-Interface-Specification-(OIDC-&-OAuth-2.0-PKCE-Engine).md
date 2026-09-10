@@ -1,5 +1,3 @@
-# OpenAPI 3.0 Client Interface Specification (OIDC & OAuth 2.0 PKCE Engine)
-
 This document provides the complete production-grade **OpenAPI 3.0 (Swagger)** specification for the client-facing interface exposed by the **IAM Server (Identity Provider)** [1]. It defines the REST API surface consumed by public clients (**Android SDK**, **iOS Framework**, and **Web SPAs**) operating under mandatory **Transport Layer Security (TLS/https)** [1, 9].
 
 ---
