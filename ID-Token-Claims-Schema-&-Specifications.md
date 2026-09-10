@@ -44,4 +44,3 @@ Nonce | nonce | String | REQUIRED | If a nonce parameter was supplied in the Aut
 <li><strong>Spring Boot Server</strong>: Uses the unique <code>sub</code> claim and authorization scopes embedded in corresponding Access Tokens to statelessly identify users and enforce <strong>Role-Based Access Control (RBAC)</strong> across API endpoints.</li>
 </ul>
 <hr>
-<p>💡 Would you like to outline the payload schema for the <strong>Access Token</strong> to compare the user profile claims of the ID Token with the scopes and permissions required by your Spring Boot APIs?</p></body></html>
