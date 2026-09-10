@@ -29,13 +29,16 @@
 </ul>
 <hr>
 <h2>2. IAM Server Internal Architecture &amp; Boundary Diagram</h2>
-<pre><code>graph TD
+
+```mermaid
+
+graph TD
     subgraph Public Clients Domain
         Android[Android SDK]
         iOS[iOS Framework]
     end
 
-    subgraph IAM Server Boundary (Identity Provider)
+    subgraph "IAM Server Boundary (Identity Provider)"
         subgraph Protocol Layer
             AuthEP["/oauth2/authorize &lt;br&gt; (PKCE Challenge)"]
             TokenEP["/oauth2/token &lt;br&gt; (Code &amp; Verifier Exchange)"]
@@ -81,7 +84,8 @@
 
     %% Resource Server Interactions
     SpringBoot -- Fetch JWKS --&gt; JwksEP
-</code></pre>
+
+```
 <hr>
 <h2>3. Required Protocol Endpoints &amp; API Contracts</h2>
 <p>The IAM server must expose standardized OIDC/OAuth 2.0 REST endpoints to interface with the mobile SDKs and Spring Boot backend.</p>
