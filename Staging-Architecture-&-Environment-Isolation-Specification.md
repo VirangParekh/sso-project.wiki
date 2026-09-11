@@ -97,4 +97,3 @@ Deployment Cadence | Continuous Integration (Nightly / Feature Canary Releases) 
           jwk-set-uri: https://iam.example.com/.well-known/jwks.json
 </code></pre>
 <hr>
-<p>🔄 Would you like to define the automated CI/CD pipeline strategies for running end-to-end OIDC compliance test suites against the staging server before promoting builds to production?</p></body></html>
